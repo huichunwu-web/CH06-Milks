@@ -1,0 +1,6 @@
+{
+  "name": "第六章 乳類學習評量系統",
+  "description": "依據第六章乳類講義設計的互動學習網頁，包含學生學號姓名登錄、學習字卡、溫度與乳脂參數探索、模擬測驗（含答題音效）、情境分析與 PDF 報告輸出功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
